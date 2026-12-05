@@ -15,3 +15,6 @@
 
 ## V2.1 Demo
 首页点击进入演示模式，44个模板均有虚构科研 Agent 示例。演示编辑仅当前页面会话有效，不覆盖个人模板。Studio 点击载入独立演示项目，生成含关键路径、逾期、阻塞、RAID、待决策及阶段评审的独立本地项目。日期相对载入当天。收尾模板为假设最终结果。图表仍按现有实现范围展示，未实现的专业图表不视为已上线。
+
+## V3.0 Research Operations Lab — first batch
+[Research Lab](research-lab.html): interactive fictional experiment comparison (thresholds and CSV), sequential data pipeline diagnostics (node details and JSON), training readiness simulation (evidence and Markdown). Inspired by MLflow, Airflow/DataTrove, Megatron-LM and Google SRE; original static frontend, no backend or real integrations. Demo modifications are session-only. Existing personal records remain unchanged. Source-level presence checks completed; browser tests and Pages publication not verified.
